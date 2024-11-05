@@ -1,1 +1,1 @@
-Welcome to the github-dc-pma-2024 wiki!
+https://github.com/Dejnov19/github-dc-pma-2024.wiki.git
