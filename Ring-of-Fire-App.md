@@ -16,6 +16,7 @@ Pro ukládání dat jsem si zvolil databázi Firebase, kterou jsem využil pro a
 uživatele a ukládání informací o hře a samotných uživatelích. 
 # Rozvržení aplikace
 Samotná aplikace je rozdělena na 7 samostatných aktivit zobrazených na diagramu níže 
+
 ![image](https://github.com/user-attachments/assets/b6f7290c-31b6-4ae7-88f1-b6002ae8fc3f)
 
 # Databáze Firebase 
