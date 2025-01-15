@@ -52,3 +52,4 @@ Poslední aktivitou je přidání skutečných přátel, tedy přátel, kteří 
 ![image](https://github.com/user-attachments/assets/945309cf-fd49-49b7-8049-e6eb23e3c74b)
 
 # Závěr 
+Aplikace Ring of Fire je zaměřen na zjednodušení a modernizaci klasické karetní hry pomocí mobilního rozhraní. Využití technologie Kotlin a Jetpack Compose pro návrh aplikace umožňuje flexibilní a efektivní vývoj, zatímco Firebase poskytuje bezpečné ověřování a ukládání dat o uživatelských účtech. Aplikace je rozdělená na více aktivit, které umožňují jednoduché přepínání mezi funkcemi, jako je registrace, přihlášení a samotné hraní. Aplikace je též připravena na budoucí vývoj online multiplayeru. Tento přístup přináší uživatelům moderní, přehledné a snadno dostupné prostředí pro hraní populární společenské hry.
