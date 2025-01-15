@@ -7,6 +7,13 @@ vytaženy hráči. Každá karta symbolizuje nějaký z úkolů (např. Q – oz
 master, tedy žádný hráč nesmí odpovědět na žádnou otázku hráči, který jako poslední 
 vytáhl kartu Q, jinak ho čeká trest). 
 # Technologie 
+Pro návrh hry jsem si zvolil programovací jazyk Kotlin v kombinaci se způsobem návrhu 
+Jetpack Composed, zkráceně JC. Způsob návrhu skrze JC namísto původního XML 
+jsem si zvolil z důvodu jednoduchosti, přehlednosti a modernějšího návrhu. Přestože je návrh skrze grafický designér 
+jednodušší a rychlejší, tak pro složitější grafické prvky a animace je doporučován právě 
+přístup skrze JC, podporující Material design 3 od firmy Google. 
+Pro ukládání dat jsem si zvolil databázi Firebase, kterou jsem využil pro autentizaci 
+uživatele a ukládání informací o hře a samotných uživatelích. 
 # Rozvržení aplikace
 # Databáze Firebase 
 # Aktivity 
