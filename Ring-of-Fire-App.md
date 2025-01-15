@@ -12,7 +12,15 @@ Samotná aplikace je rozdělena na 7 samostatných aktivit zobrazených na diagr
 
 # Databáze Firebase 
 V databázi Firebase jsou zvolené dvě technologie. První z nich je autentizace, kterou je využita při registraci a přihlášení uživatele. Na základě emailu a hesla je uživateli povolen/zamítnut přístup do hlavní části aplikace a zároveň přiřazení unikátní ID. 
+
+![image](https://github.com/user-attachments/assets/436760cc-fe6e-4055-aebf-4e8c5ddacd62)
+
+Druhou využitou technologií je Firestore Database, která slouží pro hlavní ukládání dat o uživatelích a jejich přátelích. Každý uživatel je uložen pod UID získáním během autentizace (přihlášení/registraci). Každý uživatel obsahuje informace o e-mailové adrese, jeho přezdívku, přátelé (skutečně zaregistrovaných uživatelích) a také je zde uložena informace o uměle vytvořených přátelích pro single-player.
+
+![image](https://github.com/user-attachments/assets/68c674e1-5be1-4014-bc8d-7f41d8391181)
+ 
 # Aktivity 
+
 # Registrace a přihlášení 
 # Přidání umělých přátel 
 # Herni aktivita 
