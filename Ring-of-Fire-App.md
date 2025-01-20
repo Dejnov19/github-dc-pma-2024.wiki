@@ -44,7 +44,8 @@ vždy uživatel na aktuálním zařízení (skrze autentizaci) propojen s inform
 ## Herni aktivita 
 Tato aktivita již slouží pro samotnou hru, kdy je balík všech 52 karet (každá karta má svůj vlastní snímek) náhodně zamíchán. Následně je vybrán hráč, který hru začíná. Poté se hráči střídají, dokud nejsou z balíku sebrány všechny karty a hra je tím dokončena. Ve vrchní části je vždy červeně napsáno jméno hráče, kterému patří aktuální karta a musí tedy splnit úkol. Pod jménem je vypsán název pravidla s aktuálně vylosovanou kartou. Pod samotnou kartou je pak vidět počet vytažených/zbývajících karet. 
 
-![image](https://github.com/user-attachments/assets/b144bab6-8cde-43eb-b469-e8fab75b7c50)
+![image](https://github.com/user-attachments/assets/4dbd416e-23f5-4fb5-addb-2da9aeb60cb0) ![image](https://github.com/user-attachments/assets/c5de4cf5-9d17-4388-a6e0-1479c59565f3)
+
 
 # Přidání skutečných přátel 
 Poslední aktivitou je přidání skutečných přátel, tedy přátel, kteří prošli autentizací a mají založený svůj profil. V této aktivitě je seznam všech již aktuálně přidaných přátel a možnost přidat přátelé nové nebo odebrat stávající. Pro správné přidání přátel je nutné znát jejich přezdívku ve hře. Tato možnost ve hře zatím není plně využita, jelikož slouží především pro budoucí vytvoření multi-player verze hry, která bude umožňovat hráčům hrát na více zařízeních zároveň stejnou hru obdobně, jako tomu bylo u hry, kde byli přidáni umělý uživatelé. 
